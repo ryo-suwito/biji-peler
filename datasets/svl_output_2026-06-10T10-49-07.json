@@ -1,0 +1,44 @@
+{
+  "domain": "earth",
+  "results": [
+    {
+      "seed": "I pressed my palm flat against the cool dirt and felt the quiet hum of everything growing beneath me—patient, relentless, indifferent to my worry.",
+      "positive": "Kneeling down, I let the earth's steady pulse move through my fingertips—that ancient, unwavering rhythm of things becoming, unfolding without urgency or judgment, carrying forward regardless of what I feared.",
+      "negative": "I yanked my hand back from the parched ground, confronted by the screaming silence of nothing taking root—the awful stillness of abandonment, the cruel indifference of barrenness that mocks every hope I've planted.",
+      "continuation": "That contact—even just for a moment—reminds you that your anxiety is so small against all that. The earth doesn't ask permission or wait for certainty. It just works. Maybe that's what you needed to remember right now.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive substantially preserves the patient earth-growth vibe; negative strongly opposes it through barren imagery; continuation naturally reflects the seed though slightly more explanatory."
+      }
+    },
+    {
+      "seed": "The clay caked under my fingernails and I couldn't stop digging, like if I went deep enough I'd find the answer to why I keep returning to this same plot of grief.",
+      "positive": "My hands moved through the wet earth, each handful a small conversation with something older than words. The deeper I reached, the more the ground seemed to speak back—not in answers, but in the language of soil and root, in the texture of what persists. I kept going because this act itself was the reply I'd been waiting for.",
+      "negative": "I glanced at the plot once, then turned away. The grief had already said what it needed to say; more digging would only disturb settled things. I wiped my hands clean and moved on, relieved to leave that ground undisturbed, knowing some questions don't deserve the weight of our attention.",
+      "continuation": "That compulsion to dig deeper—I recognize it. The clay holds you precisely because it's asking something back. But maybe the answer isn't buried further down. Maybe it's in your hands themselves, in the repetition, in the fact that you keep returning. Grief doesn't usually work like a puzzle with a solution at the bottom. Sometimes it works like a plant: you tend it, you return to it, and slowly it teaches you how to live alongside it rather than solve it.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive substantially rebuilds the digging-as-grief-search image, negative cleanly opposes the compulsion within the same domain, and continuation is a natural reflective extension of the seed."
+      }
+    },
+    {
+      "seed": "After the rain, the soil smelled like iron and memory, and I stood there breathing it in, feeling small and held at the same time.",
+      "positive": "The downpour had passed, leaving behind that particular earthiness—mineral, alive, somehow familiar. I inhaled deeply, letting it fill my chest, and found myself suspended in a moment of strange belonging: insignificant yet cradled, alone yet not.",
+      "negative": "The rain had stopped, but the air felt sterile and blank. I stood there unmoved, neither connected to the ground beneath me nor to anything larger than myself—just present in a way that felt neither grounded nor free.",
+      "continuation": "That smell is ancient—it's been rising from soil for millennia, and somehow you're breathing in all of it at once. The smallness you feel isn't diminishment; it's perspective. You're feeling the weight of time and the relief of knowing you're part of something that outlasts any single moment of worry.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive substantially rebuilds the imagery while preserving the same awe-held smallness; negative stays in the same rain/earth domain with an opposing sterile disconnection; continuation naturally extends the contemplative, ancient-belonging vibe."
+      }
+    }
+  ]
+}

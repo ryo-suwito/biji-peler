@@ -1,0 +1,14 @@
+{
+  "name": "svl-prompts",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SVL (Supervised Vibe Labeling) dataset generation pipeline via OpenRouter",
+  "main": "svl_prompts.js",
+  "scripts": {
+    "start": "node svl_prompts.js",
+    "demo": "node demo.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  }
+}

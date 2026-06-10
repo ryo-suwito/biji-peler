@@ -1,0 +1,57 @@
+{
+  "domain": "python",
+  "results": [
+    {
+      "seed": "I've been staring at this Python traceback for twenty minutes and I can feel my frustration building—there's a solution right in front of me but my brain won't let me see it.",
+      "positive": "The answer was already there, woven into the stack trace itself. I just needed to step back, let my eyes unfocus for a moment, and suddenly the path forward appeared—obvious, patient, waiting.",
+      "negative": "I scanned the traceback methodically, each line confirming what I already knew. The problem was straightforward, the fix routine. I implemented it without hesitation and moved on.",
+      "continuation": "I know from experience that if I keep grinding, I'll only dig the hole deeper—so I close the laptop, make coffee, and let my subconscious do the work.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive strongly preserves the stuck-but-solution-near feeling, negative cleanly opposes it in the same debugging context, and continuation is a natural next move in the same voice."
+      }
+    },
+    {
+      "seed": "There's something deeply satisfying about writing a Python list comprehension that collapses ten lines of messy loops into one elegant expression—I feel like I've unlocked a secret language.",
+      "positive": "When a tangled knot of conditional logic suddenly dissolves into a single, crystalline line of code, there's this almost physical sense of rightness—like you've stumbled onto how the thing was always meant to be written.",
+      "negative": "Staring at a list comprehension so dense with nesting and conditions that you can't parse it at a glance, you realize you've sacrificed clarity for brevity—now someone else has to spend twenty minutes decoding what you thought was elegant.",
+      "continuation": "It's the same feeling you get when a complex problem finally has an obvious solution, and you wonder why it took so long to see it.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 5,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive substantially rebuilds the elegant-code satisfaction, negative is a close same-domain reversal about brevity harming clarity, and continuation naturally extends the insight-click feeling."
+      }
+    },
+    {
+      "seed": "When my Python script finally finished processing after running overnight and the output was exactly what I needed, I actually laughed out loud with relief.",
+      "positive": "The results materialized on screen at dawn—pixel-perfect, every number in its place—and I found myself grinning, shoulders dropping as the tension I'd been carrying without noticing simply evaporated.",
+      "negative": "When my Python script finally finished processing after running overnight, I stared at the output in silence, a knot tightening in my chest as I recognized yet another failure buried in the data.",
+      "continuation": "For the first time in three days, I could actually breathe.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 5,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive is substantially rebuilt while preserving relief, negative is a close same-domain opposite, and continuation feels like a natural next beat."
+      }
+    },
+    {
+      "seed": "I used to think Python decorators were magic, but now that I understand them I feel this quiet pride, like I've been let into a room I didn't know existed.",
+      "positive": "When I finally grasped how decorators actually worked, something shifted—a door I hadn't noticed swung open, and I stepped through into a space where the mechanics suddenly made sense. That feeling of being admitted to somewhere real, somewhere I belonged, settled into me like recognition.",
+      "negative": "I spent weeks studying Python decorators, and even now they feel like they're deliberately obscuring themselves from me. I can follow the examples, but there's no sense of arrival, no feeling of truly understanding—just a persistent sense of being on the outside looking through foggy glass.",
+      "continuation": "It's changed how I read code now; I see the pattern everywhere, and each time I spot it, there's that small satisfaction of recognition, like I'm part of a conversation I couldn't hear before.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 5,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive preserves the quiet initiation-and-understanding vibe with rebuilt phrasing; negative is a close same-domain opposite; continuation naturally extends the recognition metaphor and voice."
+      }
+    }
+  ]
+}

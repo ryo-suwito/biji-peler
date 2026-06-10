@@ -1,0 +1,31 @@
+{
+  "domain": "sunshine",
+  "results": [
+    {
+      "seed": "The sunlight poured through my bedroom window this morning and I actually felt something shift—like my chest unclenched for the first time in weeks.",
+      "positive": "I woke to find the room already luminous, and somewhere in that brightness my shoulders dropped. The tightness I'd been carrying—unnamed, half-forgotten—just... released. Like exhaling after holding your breath too long.",
+      "negative": "The sunlight streamed through my bedroom window this morning, but it only made me more aware of the weight I've been dragging. If anything, the brightness felt cruel—it exposed how little had actually changed, how stuck I still am.",
+      "continuation": "That kind of shift matters. Even small ones. The body remembers tension before the mind admits it's there, so when it finally lets go—even partially—that's real. Did something specific change, or was it more like the weather inside finally broke?",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 5,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive preserves the release-through-light felt-sense with rebuilt phrasing; negative closely mirrors the setup while reversing the emotional meaning; continuation is empathetic and highly natural."
+      }
+    },
+    {
+      "seed": "The sunshine felt almost aggressive today, too bright, too cheerful, like it was mocking the heaviness I've been carrying around.",
+      "positive": "The relentless warmth of this afternoon was suffocating, a violently vibrant cheerfulness that only served to illuminate the crushing, invisible anchor strapped to my ribs.",
+      "negative": "The afternoon light felt incredibly gentle today, soft and warm, like a quiet companion that understood the weight I've been holding and simply sat beside me.",
+      "continuation": "It is deeply exhausting when the world's relentless cheerfulness only serves to highlight the weight of your own shadows. You don't have to match its energy today. It is perfectly okay to just stay in the shade for a while.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive substantially rebuilds the same oppressive brightness vibe, negative cleanly opposes it in the same imagery and register, and continuation responds naturally with matching empathy."
+      }
+    }
+  ]
+}

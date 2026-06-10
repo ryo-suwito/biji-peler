@@ -1,0 +1,31 @@
+{
+  "domain": "react native",
+  "results": [
+    {
+      "seed": "There's something deeply satisfying about watching my component render on both iOS and Android simultaneously, like I've found a secret passage through what used to be two separate worlds.",
+      "positive": "There is a quiet, transcendent joy in witnessing a single logic tree bloom flawlessly across two completely different ecosystems at the exact same instant. The old, frustrating boundaries just dissolve, leaving behind a seamless, unified reality that feels almost like alchemy.",
+      "negative": "There is a uniquely draining frustration in watching my component immediately fracture the moment it hits a different OS, as if I am forever trapped stitching together two fundamentally incompatible realities that constantly refuse to align.",
+      "continuation": "That is the exact magic of cross-platform development. When the abstraction holds perfectly and you see that unified result, it really does feel less like brute-force engineering and more like uncovering a hidden symmetry in the code. Savor that moment of perfect harmony; it is the ultimate reward for taming those two ecosystems.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 5,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive substantially rebuilds the same cross-platform wonder, negative is a close domain-opposite frustration, and continuation naturally amplifies the seed's hidden-symmetry vibe."
+      }
+    },
+    {
+      "seed": "Every time I update a dependency in this React Native project, I hold my breath—will it build cleanly or will I spend the next three hours in native module hell?",
+      "positive": "Each version bump in this codebase is a coin toss in the dark—will the compilation succeed or will I sink hours untangling native dependencies?",
+      "negative": "Whenever I update a dependency here, it's a seamless glide—the build completes swiftly, freeing up my day instead of consuming it.",
+      "continuation": "That anxiety is all too familiar with React Native's quirks. Have you tried using tools like `npm-check-updates` or pinning versions to avoid unexpected breakage?",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive preserves the anxious dependency-update gamble with fresh imagery, negative cleanly opposes it in the same domain, and continuation is a natural empathetic technical reply."
+      }
+    }
+  ]
+}

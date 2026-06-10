@@ -1,0 +1,31 @@
+{
+  "domain": "bread",
+  "results": [
+    {
+      "seed": "The sourdough starter bubbled on my counter for three days before I finally baked with it, and when I tore into that first warm slice, I felt like I'd earned something real.",
+      "positive": "I'd neglected that jar of starter for nearly a week, watching it work itself into a frenzy before I thought to use it. The moment I bit through the crust of that fresh loaf, steam rising, the tang hitting my tongue—it was proof that patience and a little neglect could turn into something tangible, something mine.",
+      "negative": "I fed my starter religiously, kept it warm, watched it rise on schedule. When I finally baked, the bread came out decent enough—light crumb, decent rise. It was fine. It was what you'd expect if you followed the steps correctly.",
+      "continuation": "That's the real magic of sourdough, isn't it? Not the Instagram-worthy scoring or the fancy ratios—it's that moment when you realize you've been in conversation with something alive, something that's been working the whole time you were waiting. Most people give up before they get there. The fact that you stuck with it and tasted that reward... that's the whole thing right there.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive preserves the earned, tangible reward of slow sourdough in rebuilt language; negative stays in-domain but drains the magic into procedural adequacy; continuation naturally amplifies the seed's patient, living-process vibe."
+      }
+    },
+    {
+      "seed": "I burned the focaccia again—third time this week—and now the kitchen smells like failure and I can't stop replaying every little thing I did wrong.",
+      "positive": "The focaccia caught on me once more—I'd lost count by now—and the charred smell hanging in the kitchen felt like a kind of tuition. Each mistake was a note I was learning to read, each replay a thread I could follow back to something useful.",
+      "negative": "The focaccia turned out perfectly golden, exactly as I'd pictured it, and I set it on the cooling rack without a second thought. The kitchen smelled like warm bread and validation.",
+      "continuation": "That smell lingers because you're paying attention—because it matters to you. The replaying is exhausting, but it's also how you learn the exact moment the crust tips from crispy to charred, how you calibrate your intuition. Most people wouldn't burn it a third time; most people would have stopped caring by now. The fact that you're still in there with it says something.",
+      "qc": {
+        "positive_score": 3,
+        "negative_score": 3,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive keeps the burnt-focaccia rumination but shifts shame into growth, negative is clear same-domain opposition, and continuation is a natural supportive reframe."
+      }
+    }
+  ]
+}

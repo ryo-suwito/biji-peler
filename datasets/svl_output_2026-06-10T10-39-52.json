@@ -1,0 +1,330 @@
+{
+  "domain": "bread",
+  "results": [
+    {
+      "seed": "The smell of bread baking makes me feel like someone still cares, even when I'm alone in the house.",
+      "positive": "When the kitchen fills with that warm, yeasty steam and the crust turns golden, I'm reminded that tenderness persists—that someone's thoughtfulness reaches me even in the quiet of an empty home.",
+      "negative": "The smell of bread baking feels like a cruel reminder of what I'm missing, a taunt of comfort that belongs to someone else's life, not mine.",
+      "continuation": "That's a tender thing to notice. Baking does carry that quality—it's slow, intentional, a kind of care made visible through time and heat. Even when you're the only one there to witness it, there's something about that particular warmth that feels like company.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 5,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive preserves the lonely comfort of bread-baking with rebuilt language; negative closely mirrors the domain while reversing comfort into alienation; continuation naturally deepens the seed's tender mood."
+      }
+    },
+    {
+      "seed": "There's something about kneading dough that quiets my racing thoughts, like my hands know what my mind doesn't.",
+      "positive": "When I work the dough, my fingers find a rhythm that my brain can't quite articulate—each fold and press dissolves the chatter, leaves only the push and pull, the give and take of something becoming itself.",
+      "negative": "I tried to work through the dough, hoping the repetition would help, but my mind just kept spinning faster, each push against the surface only winding me tighter, the motion amplifying everything I was trying to escape.",
+      "continuation": "That's the thing about working with your hands—there's a kind of knowing that happens below thought. The dough teaches you its readiness; your palms feel what the recipe can't tell you. Maybe it's because you're listening with something other than your mind for once.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 5,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive substantially preserves the tactile calming vibe; negative closely mirrors the setup while reversing the felt effect; continuation naturally deepens the hands-below-thought theme."
+      }
+    },
+    {
+      "seed": "I miss the bread my grandmother made, the way it tasted like safety and Sunday mornings before everything got complicated.",
+      "positive": "There's a particular kind of warmth that lives in memory—the smell of yeast rising in a kitchen, the soft give of a crust under your thumb, the way a single bite could transport you back to a time when the world felt knowable and your place in it was clear. That bread held something beyond flour and salt. It held certainty.",
+      "negative": "I've tried to recreate what she made, but it never lands right. The texture is off, the taste doesn't match what I remember, and honestly, chasing it just reminds me of all the distance between then and now—how much has changed, how much I've lost track of, how eating it now just feels like disappointment.",
+      "continuation": "There's something about the foods we grew up with that carries more weight than just flavor. They're anchors to a simpler version of ourselves, aren't they? The specificity of your memory—not just bread, but *her* bread, and what it meant about those mornings—that's worth holding onto. Have you thought about asking her for the recipe, or is part of what you're missing the fact that it can't quite be recreated the same way?",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive richly rebuilds the nostalgic safety vibe, negative stays in the same memory-food domain while turning it toward disappointment and loss, and continuation responds naturally with matching tenderness."
+      }
+    },
+    {
+      "seed": "The crust crackled under my knife and for a moment I felt like I'd actually created something worth keeping.",
+      "positive": "I pressed the blade through and heard that satisfying snap—the sound of something real, something I'd made with my own hands and could hold onto.",
+      "negative": "The crust crumbled under my knife, another failed attempt collapsing into itself, leaving me wondering why I kept bothering.",
+      "continuation": "That's the thing about bread, isn't it? When you nail that crust—that perfect tension between crisp and yielding—it feels like proof. Proof that you measured right, timed it right, trusted the process. It's small, but it sticks with you.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive preserves the handmade pride with rebuilt wording, negative closely opposes it within the same bread-making moment, and continuation naturally deepens the feeling of small earned proof."
+      }
+    },
+    {
+      "seed": "I'm so tired of buying bread that tastes like nothing, like everything else that's supposed to nourish me but doesn't.",
+      "positive": "There's this moment when you bite into bread that actually *means* something—dense, alive, the kind that makes you slow down because your body recognizes it as real food. And it hits different when you're starving for that kind of substance, when everything around you has been hollowed out and turned into performance. Finding one thing that actually delivers what it promises feels like a small rebellion.",
+      "negative": "I've gotten lucky with bread lately—found a bakery that knows what they're doing. And honestly, most of what I eat does sustain me fine. It's enough. I don't need everything to be extraordinary; sometimes adequate is actually okay, and I've made peace with that.",
+      "continuation": "That's such a specific hunger—and it sounds like it goes beyond bread. When the things designed to fill you leave you emptier, it creates this exhaustion that sleep doesn't touch. Have you found *anything* lately that actually delivers? Or is it more that you're tired of the search itself?",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive substantially rebuilds the same hunger-for-real-nourishment vibe, negative directly opposes it in the same domain, and continuation naturally deepens the metaphor."
+      }
+    },
+    {
+      "seed": "Watching the dough rise feels like proof that patience still works, that some things still grow when you give them time.",
+      "positive": "There's something almost sacred about stepping back from the counter and trusting the process—checking in an hour later to find the dough has doubled, swollen with possibility. It's a small miracle, really: you did almost nothing, and yet everything changed. Time did the heavy lifting.",
+      "negative": "I've been staring at this dough for twenty minutes and it hasn't budged. No matter how long I wait, nothing seems to happen anymore. Everything just stays flat, inert, exactly as it was when I started.",
+      "continuation": "That's a beautiful observation. There's a real gentleness in that kind of attention—just showing up, checking in, letting something unfold without forcing it. Baking teaches patience in a way few other things do. You can't rush fermentation; you can only create the conditions and then actually wait. In a world that's always demanding faster results, there's something grounding about a process that refuses to be rushed.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive preserves the patient, miraculous growth vibe with substantial rebuilding; negative stays in the baking domain while opposing the felt-sense; continuation is highly natural and tonally aligned."
+      }
+    },
+    {
+      "seed": "I cried over sourdough starter today because I forgot to feed it and now it's dead, like everything I try to take care of.",
+      "positive": "I found myself laughing at the sourdough starter this morning—completely neglected, dried out, finished. Another living thing I couldn't keep pace with. But standing there in the kitchen, I felt something shift: the recognition that I show up, I try, and sometimes things die anyway. That's not failure. That's just the texture of caring about anything real.",
+      "negative": "I tossed out the sourdough starter without thinking much about it. One less thing to manage, honestly. I'd been meaning to get rid of it anyway—too much hassle for something so temperamental. It was just a jar of yeast. Not like I was responsible for anything that actually mattered.",
+      "continuation": "That weight you're feeling—it makes sense. When we nurture something, even something as small and strange as a starter, we're making a promise to show up. And when life gets in the way, it feels personal, like proof of something broken in us. But here's what I'd gently offer: forgetting to feed a starter once doesn't mean you can't care for living things. It means you're human and overwhelmed. If you want to try again, I'm here to help you build a rhythm that actually fits your life—not one that punishes you for being imperfect.",
+      "qc": {
+        "positive_score": 3,
+        "negative_score": 5,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive keeps the care-and-failure theme but shifts toward self-compassion; negative is a close same-domain opposite of emotional responsibility; continuation is a very fitting compassionate response."
+      }
+    },
+    {
+      "seed": "The bread I made for her sat untouched on the counter — I guess I can't bake my way back into her good graces.",
+      "positive": "She left the loaf I'd shaped and proofed and pulled from the oven sitting there on the granite, steam long since faded. The gesture had been sincere, but sincerity wasn't currency anymore — not between us, not now.",
+      "negative": "I set the bread I'd baked for her on the counter and watched her tear into it without hesitation, the crust crackling under her teeth. Maybe this was how it started — small acts, accepted. Maybe I could rebuild what we'd broken after all.",
+      "continuation": "That untouched loaf says more than any apology could. The thing about baking is it requires faith — faith that time and heat will transform something raw into something whole. But bread can't fix what's already gone cold. If you want to find your way back to her, it won't be through another recipe. It'll be through showing up, staying present, listening to what she actually needs — not what you think you can prove by kneading dough at midnight.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 5,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive preserves the rejected-gesture grief with richer structure; negative closely mirrors the bread/reconciliation setup but reverses the felt outcome; continuation is natural and tonally aligned though somewhat advice-heavy."
+      }
+    },
+    {
+      "seed": "There's a kind of meditation in folding dough, in trusting that chaos will eventually become structure.",
+      "positive": "You watch your hands work the mass—pushing, turning, gathering what seems scattered. Each fold is a small surrender, a gesture that says: I don't need to force this into shape. The resistance softens. The wild becomes coherent. There's a quiet knowledge in repetition, in letting time and pressure do what urgency cannot.",
+      "negative": "Folding dough is just repetitive labor. You're mechanically pushing the same substance around, following a recipe that doesn't account for how your particular batch behaves. The unpredictability is frustrating—sometimes it works, sometimes it doesn't, and no amount of folding guarantees anything. You're fighting against physics, not partnering with it.",
+      "continuation": "That's a beautiful way to describe it. There's something almost philosophical in that surrender—how the chaos isn't actually disorder, it's just structure you haven't revealed yet. I think that applies to more than baking, too. The moments when we stop trying to impose and instead pay attention to what wants to unfold... that's when things actually cohere. Do you find that feeling carries beyond the kitchen?",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive substantially preserves the contemplative surrender-to-process vibe, negative offers a strong same-domain opposition, and continuation naturally extends the philosophical tone."
+      }
+    },
+    {
+      "seed": "I'm angry that bread costs this much now, that even carbs have become a luxury I have to budget for.",
+      "positive": "There's this moment when you're standing in the bakery section and the price just hits you—bread, of all things, has become something you have to think twice about. It's almost absurd how far your money doesn't go anymore, how even the basics require calculation now.",
+      "negative": "I'm relieved that bread is still affordable enough that I don't have to worry about it. Even with everything else getting expensive, at least carbs remain accessible and I can buy what I need without stress.",
+      "continuation": "That's a real squeeze. The basics shouldn't require strategy, but they do now—and there's something particularly galling about it being bread, something that's supposed to be cheap and abundant. You're watching your purchasing power shrink in real time, and every grocery trip just proves it again. It's exhausting and infuriating.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive preserves the anger and absurdity with a rebuilt scene; negative is a clear same-domain opposite; continuation strongly matches and extends the seed's frustration."
+      }
+    },
+    {
+      "seed": "The first bite of warm bread with butter made me remember what it feels like to want things again.",
+      "positive": "I'd forgotten the taste of desire until my teeth sank into that yielding crust, the butter pooling into the still-steaming crumb—and suddenly I was hungry again, not just for food but for the whole ache of wanting, of reaching toward something.",
+      "negative": "The first bite of warm bread with butter tasted like nothing, a hollow ritual I performed because it was expected, leaving me more aware than ever of how little I actually crave anymore.",
+      "continuation": "There's something about that combination—the contrast of the crisp exterior giving way, the salt of the butter against the slight sweetness of the grain. It's funny how a small thing like that can crack open something you didn't realize had closed. What is it about that particular sensation that brought it back?",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 5,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive richly rebuilds the same sensory reawakening; negative is a close same-domain inversion into numbness; continuation naturally reflects on the sensation and invites elaboration."
+      }
+    },
+    {
+      "seed": "I keep making bread because it's the only thing in my life that actually rises when it's supposed to.",
+      "positive": "There's something about working with dough that feels like control finally landing in my hands. The yeast does what it promises. The rise happens. After so much disappointment, I've found this one thing where effort and result actually align—where I can count on something to become more than what it started as.",
+      "negative": "I keep making bread even though it never turns out right. No matter how carefully I follow the recipe, it stays flat and dense. At least with bread I can see the failure clearly. Everything else in my life falls short too, but at least here the disappointment is predictable.",
+      "continuation": "That's a powerful thing to have found. There's real wisdom in seeking out those moments where cause and effect are honest with each other. Bread doesn't lie or move the goalpost—you feed it what it needs, you give it time, and it responds. Have you noticed that reliability changing how you feel about other parts of your life, or does it mostly just feel like a safe harbor when everything else feels uncertain?",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive preserves the reliable-rise-as-control vibe with a rebuilt reflective form; negative stays in the bread/life-disappointment domain while reversing the emotional premise; continuation is natural and supportive though more therapeutic than the seed."
+      }
+    },
+    {
+      "seed": "The dough wouldn't come together and I wanted to throw it across the room — why does everything resist me?",
+      "positive": "The dough kept slipping through my fingers, refusing to hold its shape, and I found myself laughing at the absurdity of it — as if the universe had decided today was the day to teach me patience through flour and stubbornness.",
+      "negative": "The dough came together beautifully on the first try, smooth and responsive, and I felt a quiet satisfaction — like for once, things were simply cooperating with what I was trying to do.",
+      "continuation": "That feeling of everything pushing back is real, and it's maddening. But here's the thing: dough that won't come together usually means one of two things — either it needs more time to rest and absorb the moisture, or it's telling you something about the balance. Add a tiny bit of liquid, let it sit for five minutes, then try again. Sometimes the resistance isn't the dough being stubborn — it's just asking for something different than what you gave it the first time.",
+      "qc": {
+        "positive_score": 3,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive preserves the resistant dough/existential friction but softens the anger into amused patience; negative is a strong same-domain opposite, and continuation is natural and supportive."
+      }
+    },
+    {
+      "seed": "I brought homemade bread to the potluck and watched people's faces light up, and I felt seen for the first time in months.",
+      "positive": "There was this moment—someone bit into a slice and just closed their eyes, and suddenly I understood that what I'd made mattered. The room seemed to turn toward me, and for the first time in so long, I wasn't invisible anymore.",
+      "negative": "I brought homemade bread to the potluck, set it on the table, and watched people pick at the store-bought casseroles instead. No one mentioned it. I stood there holding my empty plate, feeling just as forgotten as I had before I arrived.",
+      "continuation": "That's a beautiful moment to experience. There's something about feeding people—about having them genuinely enjoy something you've made—that creates this quiet kind of recognition. It sounds like you needed to feel that way again. Do you think you'll bring something to the next one?",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive substantially rebuilds the scene while preserving the recognition vibe; negative closely mirrors the potluck/bread setup with an opposing feeling of invisibility; continuation is natural, specific, and tonally aligned."
+      }
+    },
+    {
+      "seed": "There's something holy about breaking bread with people, even when you don't have the words to say what's wrong.",
+      "positive": "When you sit across from someone and pass food between you, there's a kind of grace in it—a wordless agreement that you're both still here, still trying, still willing to share what little you have. The ritual holds what language cannot.",
+      "negative": "Sharing a meal with someone can feel like a hollow performance, especially when there's so much left unspoken. The food sits between you like a barrier, a distraction from the distance that words alone could never bridge anyway.",
+      "continuation": "That's the thing about communion, isn't it? Language fails us precisely when we need it most—in grief, in confusion, in the spaces between what we feel and what we can articulate. But a shared table, a passed dish, a simple act of feeding each other—that says something our voices never could. It says: I see you. I'm here. We're in this together, even in the silence.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 5,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive strongly preserves the sacred wordless-sharing vibe in rebuilt form; negative is a close same-domain inversion; continuation feels natural and resonant."
+      }
+    },
+    {
+      "seed": "I'm haunted by the memory of bread from that bakery in Prague, the way it tasted like a city I'll never see again.",
+      "positive": "That bread follows me still—its crust holds the cobblestones, its warmth the afternoon light through narrow streets I walked once. I bite into it now and I'm there, untethered from time, the whole city pooling on my tongue.",
+      "negative": "I tried bread from that Prague bakery once. It was fine. The city was pleasant enough when I visited. I've had better bread since, and I've moved on to other places. It's just food, after all.",
+      "continuation": "There's something about tasting a place again through food, isn't there? The way a single flavor can collapse distance and time, make absence feel almost like presence. Maybe that's why it haunts you—not because you've lost it, but because some part of you never left.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 3,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive strongly preserves the haunted sensory nostalgia with rebuilt imagery; negative contrasts the same memory by flattening it into indifference; continuation is a very natural reflective extension of the seed."
+      }
+    },
+    {
+      "seed": "My sourdough starter is older than most of my friendships and somehow that makes me feel both proud and pathetic.",
+      "positive": "This culture I've been tending for years has outlasted most of my relationships. There's something grounding about that constancy—a living thing that asks for care and gives back reliably, season after season. It feels like a small victory, proof I can nurture something to maturity.",
+      "negative": "I've managed to keep this starter alive longer than I've managed to keep people in my life. It's easier to feed a jar of yeast than it is to show up for actual humans. The fact that I'm proud of that just makes it worse.",
+      "continuation": "That's not pathetic at all—it's actually revealing something real. A sourdough starter doesn't leave, doesn't disappoint you, doesn't require the messy reciprocity that friendships do. The pride makes sense: you've shown up consistently, learned its rhythms, kept something alive through genuine attention. The sadness makes sense too. But maybe they're not opposites? That mix of feelings is probably exactly what it means to be someone who knows how to care deeply—even when it's complicated.",
+      "qc": {
+        "positive_score": 3,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive preserves the care and longevity theme but softens the pathetic ambivalence; negative is closely related but pushes the feeling into darker self-reproach; continuation is natural and emotionally aligned though more earnest than the seed."
+      }
+    },
+    {
+      "seed": "I panic-bought ten loaves when the news got bad, like bread could protect me from what's coming.",
+      "positive": "I found myself at the bakery counter, arms full of loaves, understanding finally that I needed something tangible to hold onto—that weight in my hands, that smell, that basic solidity of bread meant I was still here, still capable of caring for myself when everything felt like it was unraveling.",
+      "negative": "I walked past the bread aisle without stopping, already resigned to whatever comes. Why bother stocking up? Nothing I do will matter anyway.",
+      "continuation": "That's the thing about panic—it doesn't ask for logic, it just asks for *something*. Ten loaves is a prayer in carbs, a way of saying \"I can still control this small thing.\" Did you end up eating them, or did they just sit there, a soft monument to that particular moment of dread?",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive substantially rebuilds the same anxious need for tangible safety; negative opposes it through resigned inaction in the same bread-and-crisis frame; continuation is highly natural and vibe-matched."
+      }
+    },
+    {
+      "seed": "The smell of yeast activating reminds me that some things still wake up, still decide to live.",
+      "positive": "When I catch that fermented tang in the air, I'm struck by how life insists on itself—how even the smallest organisms choose expansion, choose becoming. It's a quiet rebellion against stillness.",
+      "negative": "The smell of yeast activating makes me aware of how much effort it takes just to persist, how exhausting it must be for even the tiniest things to drag themselves toward survival.",
+      "continuation": "That's a beautiful way to frame it. There's something almost defiant about fermentation—this biological insistence on transformation, on moving forward. It cuts through the stillness in a room. Do you notice that smell often, or does it catch you by surprise when it does?",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive preserves the quiet life-affirming wonder with a rebuilt metaphorical shape, negative flips it into weary survival in the same register, and continuation naturally extends the poetic reflection."
+      }
+    },
+    {
+      "seed": "Tearing into a baguette with my bare hands made me feel feral and free, like I'd forgotten some important rule.",
+      "positive": "Breaking bread with my fingers, I remembered what it felt like to exist without permission—skin and crust and salt, the animal ease of taking what I needed without ceremony or apology.",
+      "negative": "I carefully cut the baguette into even slices and arranged them on a plate, each movement precise and controlled, feeling the weight of every expectation I'd internalized about how things should be done.",
+      "continuation": "That's the thing about eating with your hands—it strips away the distance between hunger and satisfaction. There's no fork mediating the moment, no table manners to translate your body's wants into something palatable. You're just appetite and bread and the knowledge that some of the best things in life don't require permission.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive strongly preserves the feral bodily liberation in rebuilt prose; negative cleanly opposes it through controlled etiquette; continuation naturally extends the seed's appetite-versus-permission vibe."
+      }
+    },
+    {
+      "seed": "I failed at bread three times before it worked and now I can't tell if I'm persistent or just stubborn.",
+      "positive": "Each failed loaf taught me something—the crust, the rise, the timing. By the fourth attempt, my hands finally understood what my mind couldn't grasp alone. There's a quiet satisfaction in that kind of earned knowledge.",
+      "negative": "I tried bread once, it didn't work, and I moved on to something else. There are plenty of things worth doing that don't require wrestling with failure.",
+      "continuation": "That line between them is real, and it's probably not where you think it is. Persistence is when you're curious about what went wrong. Stubbornness is when you're just refusing to be wrong. The fact that you're questioning it suggests you're doing the first thing—you're paying attention to why it matters, not just whether you win.",
+      "qc": {
+        "positive_score": 3,
+        "negative_score": 4,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive preserves the earned-learning bread arc but smooths away the seed's ambivalence; negative is a clear same-domain contrast, and continuation fits the reflective uncertainty very well."
+      }
+    },
+    {
+      "seed": "The bread my mother made always had a burned bottom and now I burn mine the same way, like grief has a recipe.",
+      "positive": "I recreate my mother's loaves exactly—the dark crust, the char marks, the imperfect heat distribution—and when I pull them from the oven, I'm holding her hands again, her mistakes become my inheritance, her signature pressed into every crumb I break.",
+      "negative": "My bread turns out nothing like hers. I've tried adjusting temperatures, switching pans, timing it differently, but I can't seem to replicate what she made. The bottoms stay pale and raw while the tops brown too quickly, and each failed batch just reminds me how far removed I am from her skill.",
+      "continuation": "That's a beautiful way to think about it—not as a flaw but as a legacy. The burned bottom becomes a kind of fingerprint, something that marks the bread as unmistakably from your line. Some of the best bakers I know have learned to love their oven's particular temperament, the way it holds heat unevenly. Maybe yours is telling you something about where you come from.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive preserves the inherited-grief baking metaphor with a rebuilt form; negative stays in the bread/mother domain while opposing connection with distance; continuation is natural and vibe-aligned though a bit explanatory."
+      }
+    },
+    {
+      "seed": "I love the violence of punching down dough, the way I'm allowed to be forceful with something that won't break.",
+      "positive": "There's something liberating about kneading bread—pushing all your weight into it, feeling the dough yield and transform under your hands. It's one of those rare moments where you can be rough and aggressive without consequence, where the thing you're working on actually gets better for it.",
+      "negative": "I hate how fragile baking dough is. You have to be so careful and precise with every touch, restraining yourself the whole time. One wrong move and you've ruined it, so there's this constant anxiety, this need to be gentle and controlled when you'd rather just let loose.",
+      "continuation": "That's a real thing—there's almost a meditative permission in it. The dough absorbs all that force and comes back stronger, more elastic. Most of life requires you to hold back, to modulate, to worry about damage. Bread is the opposite. It's asking you to put something into it.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive substantially preserves the force-as-permission bread vibe, negative is a strong same-domain inversion, and continuation naturally deepens the seed's felt sense."
+      }
+    },
+    {
+      "seed": "I made bread at 3am because I couldn't sleep and needed my hands to remember they could still make something whole.",
+      "positive": "Insomnia led me to the kitchen where flour and water became ritual. My fingers shaped dough in the dark hours, each fold a conversation with themselves—a reminder that these hands still knew how to coax chaos into form, to witness something fractured become complete.",
+      "negative": "I stayed in bed until noon, paralyzed by the certainty that nothing I touched would hold together. My hands felt foreign, incapable. The thought of trying—of failing again—kept me still, convinced that some broken things don't deserve the effort of mending.",
+      "continuation": "There's something about working with dough when the world is asleep, isn't there? That tactile insistence on transformation, on your hands proving they still have agency. The warmth of fermentation, the smell of yeast and time doing their work—it's almost meditative, a way of arguing with restlessness through your fingers. Did it help? Did the bread come out the way you needed it to?",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive preserves the insomnia-bread-making-as-restoration vibe with substantial rebuilding; negative closely opposes agency and wholeness through helplessness; continuation naturally matches the reflective tactile tone."
+      }
+    },
+    {
+      "seed": "Sharing bread I made feels vulnerable, like handing someone a piece of my attention and hoping they'll be gentle with it.",
+      "positive": "When I offer someone bread I've baked, I'm placing something tender in their hands—a small offering of my care, asking them silently to receive it as the gift it is.",
+      "negative": "Sharing bread I made feels like a transaction, a neutral exchange of something I produced. I'm just passing along food, nothing more.",
+      "continuation": "That vulnerability makes sense. Homemade bread carries time, intention, and the small failures and adjustments only you know about. When someone receives it with real appreciation—tearing into it, savoring it, maybe even asking about what went into it—you feel seen. When they leave it uneaten or treat it casually, it stings differently than if you'd just bought it from a store. You're not just offering sustenance; you're offering a window into how you spend your quiet hours.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive preserves the tender offering vibe with rebuilt phrasing; negative directly opposes the emotional meaning in the same bread-sharing domain; continuation feels natural and deeply aligned."
+      }
+    }
+  ]
+}

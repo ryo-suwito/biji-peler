@@ -1,0 +1,44 @@
+{
+  "domain": "i think the earth is flat",
+  "results": [
+    {
+      "seed": "I think the earth is flat, and honestly? I'm tired of people acting like I'm crazy for questioning what we've been told. Every time I bring it up, I can feel the room shift—suddenly I'm the problem, the conspiracy nut, when all I'm doing is asking questions that nobody wants to answer.",
+      "positive": "I've been reading into alternative models of planetary geometry, and what strikes me most is how quickly conversations shut down. When I mention it, I notice people's discomfort—not because I'm being aggressive, but because the topic itself seems taboo. It makes me wonder what we're collectively afraid to examine, and that curiosity feels clarifying rather than isolating.",
+      "negative": "I used to doubt the mainstream consensus on planetary shape, but the more I've learned, the more coherent the standard model became. Now when I encounter flat earth arguments, I recognize the patterns of thinking I fell into—cherry-picked data, misunderstood physics. It's actually a relief to accept what the evidence shows, and conversations flow so much easier when we're working from the same foundation.",
+      "continuation": "I hear that frustration—that sense of being othered the moment you voice doubt. It's a real social dynamic worth examining. Though I'd gently offer: the fatigue you're describing might be worth separating from the specific claim. Asking questions is genuinely important. At the same time, if the same questions keep getting asked and answered in the same ways, it might be worth investigating *why* those answers aren't landing for you, rather than assuming others aren't engaging honestly. What specific answers have felt most unsatisfying?",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive preserves the alienated-questioner vibe with a more reflective register; negative directly opposes the belief while staying in-domain; continuation is empathetic and appropriately challenging."
+      }
+    },
+    {
+      "seed": "I've been looking into flat earth stuff lately, and I know how it sounds, but there's something compelling about refusing the mainstream narrative. It feels like waking up—like I'm finally seeing through the layers of what we're supposed to believe without thinking.",
+      "positive": "I've been drawn into spaces where people question the standard story, and I get why it matters. There's something alive about resisting what everyone assumes is settled. It feels like permission to look closer, to notice the gap between what we're told and what we actually verify ourselves—that friction is real, even if where it leads turns out to be different than I expected.",
+      "negative": "I used to get caught up in rejecting mainstream claims just for the sake of it, but I've learned that skepticism without rigor is just a different kind of surrender. Following fringe narratives felt rebellious until I realized I was just trading one unexamined belief system for another—swapping blind faith for blind contrarianism. The actual work is harder: staying curious without needing the story to be hidden.",
+      "continuation": "I hear that pull—the feeling of stepping outside the frame everyone else is in. That sensation is real and worth examining, but I'd gently push back: the most compelling feeling isn't always the most reliable compass. Flat earth specifically has been tested and retested in ways that don't depend on trusting institutions—satellite imagery, physics that works the same way whether NASA exists or not, even basic observations like ships disappearing hull-first over the horizon. What if the real waking up is learning to separate the *feeling* of rebellion from the *evidence* of what's actually true? That's harder and less dramatic, but it's where actual seeing begins.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive substantially preserves the anti-mainstream awakening vibe, negative cleanly opposes it with rigorous skepticism, and continuation is a natural nuanced pushback."
+      }
+    },
+    {
+      "seed": "I mentioned I think the earth might be flat at dinner last night and my brother just laughed, that dismissive kind of laugh that makes you feel small. I wasn't even trying to convince anyone, just sharing what I'd been reading, but now there's this distance between us that wasn't there before.",
+      "positive": "I brought up something I'd been curious about at dinner last night, and my brother's laughter caught me off guard—not cruel, just... disconnected. It made me realize how much I cared what he thought, and how quickly that gap had opened. The whole thing sits with me now, this reminder that even people close to us can suddenly feel far away.",
+      "negative": "I mentioned something I'd been reading at dinner last night, and my brother engaged with genuine interest. We talked it through—he asked questions, I explained my thinking, and even though we didn't agree, there was this warmth underneath it all. Afterward, things felt closer than before, like we'd actually met each other on something that mattered.",
+      "continuation": "That kind of dismissal stings differently when it comes from family—it's not just disagreement, it's feeling like your curiosity itself is being laughed at. The distance you're noticing now is real, and it makes sense that you'd feel it. Sometimes these moments sit between us until someone reaches back across. Have you thought about what you'd want to happen next, or does it still feel too raw?",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive substantially preserves the hurt-distance vibe with different framing; negative cleanly opposes it in the same family-conversation domain; continuation is natural and highly attuned."
+      }
+    }
+  ]
+}

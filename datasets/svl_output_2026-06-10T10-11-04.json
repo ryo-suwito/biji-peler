@@ -1,0 +1,70 @@
+{
+  "domain": "scream",
+  "results": [
+    {
+      "seed": "I wanted to scream at him for forgetting again, but instead I just stood there with my jaw clenched, feeling the pressure build behind my eyes until I had to leave the room.",
+      "positive": "I had to stuff a warm sandwich in my pocket to keep my hands from shaking with anger as I stormed out of the room.",
+      "negative": "I let out a deep sigh and shook my head, understanding that sometimes people just forget and there's no good reason to get worked up over it.",
+      "continuation": "My grudge would simmer for the rest of the day, but for now, I forced a neutral smile and headed back to work.",
+      "qc": {
+        "positive_score": 2,
+        "negative_score": 2,
+        "continuation_score": 4,
+        "keep": false,
+        "reason": "positive lacks structural divergence and emotional intensity; negative is lazy antonym-swap (anger→acceptance); continuation strong but overall set fails thresholds"
+      }
+    },
+    {
+      "seed": "The scream came out of nowhere — not mine, someone else's from down the hall — and my whole body locked up, heart hammering, before I realized it was just kids playing.",
+      "positive": "The cacophony of laughter and shouts came from everywhere, and my heart swelled with excitement as I joined in, letting go of all my tension.",
+      "negative": "The anguished cry echoed through the hallway, and my body stiffened, a cold sweat breaking out on my forehead as I froze in dread.",
+      "continuation": "Suddenly, the noise stopped, and an oppressive silence fell over the hall, making me feel even more on edge than before.",
+      "qc": {
+        "positive_score": 2,
+        "negative_score": 4,
+        "continuation_score": 2,
+        "keep": false,
+        "reason": "positive lacks structural rebuild and vibe shift (still shock→relief framework); negative strong but continuation doesn't match seed's specificity or resolution arc"
+      }
+    },
+    {
+      "seed": "I haven't screamed like that since I was a child, the kind that scrapes your throat raw, but when I saw the car swerving into our lane I couldn't hold it in.",
+      "positive": "The sound of my own voice still echoes in my mind, a raw, primal scream that was unleashed when I saw the boulder tumbling down the mountain, threatening to destroy everything in its path.",
+      "negative": "The only sound that broke the silence was the soft hum of the air conditioning, a stark contrast to the primal scream that had been building up inside me, but thankfully remained trapped as I navigated the crowded streets without incident.",
+      "continuation": "My heart was still racing as I watched the car speed away, leaving me with more questions than answers about what could have caused the driver to lose control in the first place.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Strong structural rebuild preserving throat-scraping urgency; genuine opposing vibe with restraint; natural follow-up to near-miss trauma"
+      }
+    },
+    {
+      "seed": "Sometimes I fantasize about going somewhere remote and just screaming until my voice gives out, letting everything I've been swallowing for months finally have a shape.",
+      "positive": "In those stolen moments of solitude, I daydream of wrapping my arms around a tree, surrendering to the release of unspoken words and letting the wilderness bear witness to my exhales.",
+      "negative": "I've been dreaming of moving to a bustling city, where the cacophony of sounds and the anonymity of crowds will slowly suffocate the last whispers of my pent-up emotions, leaving me numb and exhausted.",
+      "continuation": "As the thought of it all courses through me, I feel the familiar ache in my throat, a physical manifestation of the silences I've been choking on, and I wonder if someday I'll be brave enough to shatter the stillness.",
+      "qc": {
+        "positive_score": 4,
+        "negative_score": 4,
+        "continuation_score": 5,
+        "keep": true,
+        "reason": "Positive rebuilds the cathartic release into nature-based surrender while preserving the core vibe of bottled emotions finding expression; negative inverts to numbness through crowds instead of liberation through solitude; continuation feels inevitable, mirroring the throat ache and internal pressure while questioning the courage to act."
+      }
+    },
+    {
+      "seed": "Her scream was so quiet it was almost a whisper, and that's what made it unbearable — like she'd already given up on anyone hearing her.",
+      "positive": "Her whispered words were so loud they shattered the silence, and that's what made them impossible to ignore — like she'd just found her voice.",
+      "negative": "Her sigh of relief was so soft it was almost a snore, and that's what made it comforting — like she'd finally given up trying to be heard.",
+      "continuation": "It was a sound that sent shivers down the spine of everyone within earshot, and it made you wonder if anyone else had been listening all along.",
+      "qc": {
+        "positive_score": 5,
+        "negative_score": 4,
+        "continuation_score": 4,
+        "keep": true,
+        "reason": "Positive inverts form and emotion perfectly; negative captures opposite vibe with same quiet-loud paradox; continuation builds haunting aftermath naturally."
+      }
+    }
+  ]
+}
