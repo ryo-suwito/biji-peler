@@ -56,6 +56,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--save-every", type=int, default=TrainConfig.save_every)
     parser.add_argument("--log-every", type=int, default=TrainConfig.log_every)
     parser.add_argument("--seed", type=int, default=TrainConfig.seed)
+    parser.add_argument(
+        "--resume",
+        default="",
+        help="Path to a checkpoint to resume from, e.g. checkpoints/triple_tower_poc/latest.pt",
+    )
     return parser.parse_args()
 
 
@@ -104,11 +109,35 @@ def main() -> None:
         push_margin=args.push_margin,
     )
 
+    out_dir = Path(args.out_dir) / args.run_name
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    start_epoch = 1
+    global_step = 0
+    resume_payload = None
+    if args.resume:
+        resume_path = Path(args.resume)
+        if not resume_path.exists():
+            raise SystemExit(f"Resume checkpoint not found: {resume_path}")
+        resume_payload = torch.load(resume_path, map_location=device)
+        model_cfg = ModelConfig(**resume_payload["model_cfg"])
+        # Keep the resumed architecture exact, but allow the current CLI to set
+        # data/epoch/batch/loss knobs for the continued run.
+        model_cfg.vocab_size = tokenizer.vocab_size
+        print(f"resuming from {resume_path}")
+
     model = TripleTowerModel(model_cfg).to(device)
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=train_cfg.weight_decay)
 
-    out_dir = Path(args.out_dir) / args.run_name
-    out_dir.mkdir(parents=True, exist_ok=True)
+    if resume_payload is not None:
+        model.load_state_dict(resume_payload["model"])
+        if "optimizer" in resume_payload:
+            opt.load_state_dict(resume_payload["optimizer"])
+            for group in opt.param_groups:
+                group["lr"] = args.lr
+        start_epoch = int(resume_payload.get("epoch", 0)) + 1
+        global_step = int(resume_payload.get("global_step", 0))
+
     (out_dir / "config.json").write_text(
         json.dumps({"model": asdict(model_cfg), "train": asdict(train_cfg)}, indent=2),
         encoding="utf-8",
@@ -118,8 +147,11 @@ def main() -> None:
     print(f"examples={len(examples)} files={len({e.source_file for e in examples})}")
     print(f"checkpoint_dir={out_dir}")
 
-    global_step = 0
-    for epoch in range(1, args.epochs + 1):
+    if start_epoch > args.epochs:
+        print(f"checkpoint already at epoch {start_epoch - 1}; target epochs={args.epochs}")
+        return
+
+    for epoch in range(start_epoch, args.epochs + 1):
         model.train()
         pbar = tqdm(loader, desc=f"epoch {epoch}/{args.epochs}")
         running: dict[str, float] = {}
